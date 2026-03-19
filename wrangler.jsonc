@@ -12,6 +12,14 @@
 	},
 	"compatibility_flags": [
 		"nodejs_compat"
+	],
+	"d1_databases": [
+		{
+			"binding": "d1_comments_api",
+			"database_name": "d1-comments-api",
+			"database_id": "be152054-89b0-4f95-94a1-d36097732802",
+			// "remote": true
+		}
 	]
 	/**
 	 * Smart Placement
